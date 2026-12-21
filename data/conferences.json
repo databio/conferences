@@ -996,12 +996,16 @@
       "year": 2027,
       "location": "Cold Spring Harbor, NY",
       "start_date": "2027-11-03",
-      "end_date": "2027-11-05",
+      "end_date": "2027-11-06",
       "link": "https://meetings.cshl.edu/meetings.aspx?meet=INFO",
       "deadlines": [
         {
           "name": "Abstract",
           "date": "2027-08-13"
+        },
+        {
+          "name": "Scholarship applications",
+          "date": "2027-09-15"
         }
       ]
     },
@@ -1161,6 +1165,14 @@
         {
           "name": "Paper",
           "date": "2026-11-04"
+        },
+        {
+          "name": "Poster",
+          "date": "2027-02-01"
+        },
+        {
+          "name": "Travel fellowship applications",
+          "date": "2027-02-01"
         }
       ]
     },
