@@ -1177,6 +1177,21 @@
       ]
     },
     {
+      "name": "useR",
+      "full_name": "useR! 2027",
+      "year": 2027,
+      "location": "Santiago, Chile",
+      "start_date": "2027-07-20",
+      "end_date": "2027-07-23",
+      "link": "https://user2027.r-project.org/",
+      "deadlines": [
+        {
+          "name": "Call for proposals",
+          "date": "2027-01-30"
+        }
+      ]
+    },
+    {
       "name": "WABI",
       "full_name": "Workshop on Algorithms in Bioinformatics 2027",
       "year": 2027,
