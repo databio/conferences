@@ -1,4 +1,5 @@
 name: validate
+description: Checks the conference data and research state, then runs the type check and tests.
 
 on:
   pull_request:

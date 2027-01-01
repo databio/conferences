@@ -1,4 +1,5 @@
 name: Scheduled conference update
+description: Researches conference dates and deadlines every Monday and opens or updates one PR for review.
 
 # The conference updater. Every Monday at 09:00 UTC (or by hand), Claude Code
 # researches conference dates and deadlines, then opens or updates one

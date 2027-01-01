@@ -1,4 +1,5 @@
 name: conference-update scope
+description: Checks that an automated conference update PR changes only the conference data and research-state files.
 
 on:
   pull_request_target:
